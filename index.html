@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav>
+            <div class="logo">DevPortfolio</div>
+            <button id="theme-toggle">Toggle Theme</button>
+        </nav>
+
+        <header class="hero">
+            <h1>Hi, I'm <span class="highlight">AngelJoker</span></h1>
+            <!-- Typewriter effect container-->
+            <p>I am a <span id="typewriter"></span><span class="cursor"></span></p>
+            <a href="#projects" class="btn">View My Work</a>
+        </header>
+
+        <main id="projects">
+            <h2>My Projects</h2>
+            <div class="project-grid">
+                <!---Project 1 Pretend Project Examples-->
+                <div class="card">
+                    <h3>Weather Dashboard</h3>
+                    <p>A live weaather app using Fetch API.</p>
+                    <div class="tags"><span>JavaScript</span><span>API</span></div>
+                </div>
+                <!--Project 2 Pretend Project Example-->
+                <div class="card">
+                    <h3>Task Manager</h3>
+                    <p>To-do app featuring persistent local storage.</p>
+                    <div class="tags"><span>JavaScript</span><span>HTML/CSS</span></div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Working Contact Section-->
+         <section id="contact">
+            <h2>Contact Me</h2>
+        
+             <form id="contact-form" 
+             action="https://formspree.io/f/mpqgkyja"  
+             class="fs-form"
+             target="_top"
+             method="POST"
+>
+  <div class="fs-field">
+    <label class="fs-label" for="name">Your Name</label>
+    <input class="fs-input" id="name" name="name" required />
+  </div>
+  <div class="fs-field">
+    <label class="fs-label" for="email">Email</label>
+    <input class="fs-input" id="email" name="email" required />
+    <p class="fs-description">
+      This will help me respond to your query via an email.
+    </p>
+  </div>
+  <div class="fs-field">
+    <label class="fs-label" for="message">Message</label>
+    <textarea
+      class="fs-textarea"
+      id="message"
+      name="message"
+      required
+    ></textarea>
+    <p class="fs-description">What would you like to discuss?</p>
+  </div>
+  <div class="fs-button-group">
+    <button class="fs-button" type="submit">Submit</button>
+  </div>
+</form>   
+         </section>
+
+        <script src="script.js"></script>
+    </body>
+</html>
